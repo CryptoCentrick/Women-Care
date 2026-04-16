@@ -1,0 +1,17 @@
+{
+  "name": "Women Care",
+  "short_name": "Women Care",
+  "description": "A cycle, pregnancy, and partner support observatory with deep insights and care plans.",
+  "theme_color": "#080A0F",
+  "background_color": "#080A0F",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
